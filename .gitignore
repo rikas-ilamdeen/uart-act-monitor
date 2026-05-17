@@ -1,0 +1,13 @@
+# Build artifacts
+uart-act-monitor
+*.o
+*.out
+*.exe
+
+# Editor files
+*~
+*.swp
+.DS_Store
+
+# Logs and temporary files
+/tmp/*
