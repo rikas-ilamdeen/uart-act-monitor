@@ -19,3 +19,5 @@ int uart_receive_timeout(int fd, char *buf, size_t len, int timeout_ms);
 void uart_close(int fd);
 
 #endif
+
+/* final polish: tidy header comments */
