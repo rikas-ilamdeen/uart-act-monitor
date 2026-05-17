@@ -197,3 +197,5 @@ void uart_close(int fd)
 	if (fd >= 0)
 		(void)close(fd);
 }
+
+/* minor: comment added during history rewrite */
